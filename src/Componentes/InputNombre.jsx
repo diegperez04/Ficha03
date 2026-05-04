@@ -6,6 +6,8 @@ function InputNombre() {
   return (
     <div>
       <input
+        className="form-control"
+        placeholder="Nombre"
         type="text"
         value={nombre}
         onChange={(e) => setNombre(e.target.value)}
